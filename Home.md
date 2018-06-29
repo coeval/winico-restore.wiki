@@ -1,1 +1,1 @@
-Welcome to the winico-restore wiki!
+Herzlich willkommen. Hier findest du möglicherweise Hilfe für diese Respository bzw. deren Inhalte.
