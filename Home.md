@@ -1,1 +1,1 @@
-Herzlich willkommen. Hier findest du möglicherweise Hilfe für diese Respository bzw. deren Inhalte.
+Herzlich willkommen! Hier findest du möglicherweise Hilfe für diese Respository bzw. deren Inhalte.
